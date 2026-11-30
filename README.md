@@ -12,4 +12,4 @@ Now I build things with AI agents: I keep the architecture and decisions, agents
 - [downfall](https://github.com/mEzye/downfall) - pixel-art browser roguelike built by an agent with my game-craft skill
 - [task-manager-api](https://github.com/mEzye/task-manager-api) - my first TypeScript project, written by hand
 
-[LinkedIn](https://www.linkedin.com/in/viktor-krupa-155067453/)
+[LinkedIn](https://www.linkedin.com/in/mezy/)
