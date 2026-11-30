@@ -10,7 +10,7 @@ Now I build things with AI agents: I keep the architecture and decisions, agents
 
 <a href="https://github.com/mEzye/reword"><img src="https://raw.githubusercontent.com/mEzye/reword/main/assets/demo.gif" alt="reword dictating into Codex CLI" width="640"></a>
 
-[**Assist**](https://github.com/mEzye/Assist) - personal planner with boards, widgets, day timeline and Obsidian sync
+[**Assist**](https://github.com/mEzye/Assist) - personal planner with boards, widgets, day timeline
 
 <a href="https://github.com/mEzye/Assist"><img src="https://raw.githubusercontent.com/mEzye/Assist/main/assets/demo.gif" alt="Assist: boards, timeline and notes" width="640"></a>
 
