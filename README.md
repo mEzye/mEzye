@@ -6,7 +6,10 @@ Now I build things with AI agents: I keep the architecture and decisions, agents
 
 **Projects**
 
-- [reword](https://github.com/mEzye/reword) - offline Ukrainian voice dictation with full punctuation (Rust, CPU / NVIDIA GPU)
+[**reword**](https://github.com/mEzye/reword) - offline Ukrainian voice dictation with full punctuation (Rust, CPU / NVIDIA GPU)
+
+<a href="https://github.com/mEzye/reword"><img src="https://raw.githubusercontent.com/mEzye/reword/main/assets/demo.gif" alt="reword dictating into Codex CLI" width="640"></a>
+
 - [Assist](https://github.com/mEzye/Assist) - personal planner with boards, widgets, day timeline and Obsidian sync
 - [telegram-notifier-mcp](https://github.com/mEzye/telegram-notifier-mcp) - fork of an MCP server for working with several coding agents from Telegram
 - [downfall](https://github.com/mEzye/downfall) - pixel-art browser roguelike built by an agent with my game-craft skill
