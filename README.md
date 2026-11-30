@@ -1,6 +1,6 @@
 # Hi, I'm Viktor
 
-Software developer and a 4th-year student at Lviv Polytechnic.
+Software developer.
 I started with C++ and OpenGL, moved to Python and PyTorch, then TypeScript.
 Now I build things with AI agents: I keep the architecture and decisions, agents write most of the code.
 
