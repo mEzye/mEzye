@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Viktor
 
-<!--
-**mEzye/mEzye** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer and a 4th-year student at Lviv Polytechnic.
+I started with C++ and OpenGL, moved to Python and PyTorch, then TypeScript.
+Now I build things with AI agents: I keep the architecture and decisions, agents write most of the code.
 
-Here are some ideas to get you started:
+**Projects**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [reword](https://github.com/mEzye/reword) - offline Ukrainian voice dictation with full punctuation (Rust, CPU / NVIDIA GPU)
+- [Assist](https://github.com/mEzye/Assist) - personal planner with boards, widgets, day timeline and Obsidian sync
+- [telegram-notifier-mcp](https://github.com/mEzye/telegram-notifier-mcp) - fork of an MCP server for working with several coding agents from Telegram
+- [downfall](https://github.com/mEzye/downfall) - pixel-art browser roguelike built by an agent with my game-craft skill
+- [task-manager-api](https://github.com/mEzye/task-manager-api) - my first TypeScript project, written by hand
+
+[LinkedIn](https://www.linkedin.com/in/viktor-krupa-155067453/)
