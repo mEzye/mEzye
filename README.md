@@ -14,8 +14,11 @@ Now I build things with AI agents: I keep the architecture and decisions, agents
 
 <a href="https://github.com/mEzye/Assist"><img src="https://raw.githubusercontent.com/mEzye/Assist/main/assets/demo.gif" alt="Assist: boards, timeline and notes" width="640"></a>
 
+[**downfall**](https://github.com/mEzye/downfall) - pixel-art browser roguelike built by an agent with my game-craft skill
+
+<a href="https://github.com/mEzye/downfall"><img src="https://raw.githubusercontent.com/mEzye/downfall/main/assets/demo.gif" alt="downfall main menu" width="640"></a>
+
 - [telegram-notifier-mcp](https://github.com/mEzye/telegram-notifier-mcp) - fork of an MCP server for working with several coding agents from Telegram
-- [downfall](https://github.com/mEzye/downfall) - pixel-art browser roguelike built by an agent with my game-craft skill
 - [task-manager-api](https://github.com/mEzye/task-manager-api) - my first TypeScript project, written by hand
 
 [LinkedIn](https://www.linkedin.com/in/mezy/)
