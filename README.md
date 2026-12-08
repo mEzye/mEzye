@@ -12,6 +12,8 @@ Now I build things with AI agents: I keep the architecture and decisions, agents
 
 [**Assist**](https://github.com/mEzye/Assist) - personal planner with boards, widgets, day timeline
 
+> The demo below shows the previous UI style; it is not current.
+
 <a href="https://github.com/mEzye/Assist"><img src="https://raw.githubusercontent.com/mEzye/Assist/main/assets/demo.gif" alt="Assist: boards, timeline and notes" width="640"></a>
 
 [**downfall**](https://github.com/mEzye/downfall) - pixel-art browser roguelike built by an agent with my game-craft skill
