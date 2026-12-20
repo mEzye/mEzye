@@ -20,6 +20,8 @@ Now I build things with AI agents: I keep the architecture and decisions, agents
 
 <a href="https://github.com/mEzye/downfall"><img src="https://raw.githubusercontent.com/mEzye/downfall/main/assets/demo.gif" alt="downfall main menu" width="640"></a>
 
+[**agents-orchestrate**](https://github.com/mEzye/skills/tree/main/global/agents-orchestrate) - a skill that makes the main coding agent split work between cheaper subagents, reuse the ones that already know the code, and keep shared project notes
+
 [**skills**](https://github.com/mEzye/skills) - my skills for Claude Code and Codex
 
 [telegram-notifier-mcp](https://github.com/mEzye/telegram-notifier-mcp): fork of an MCP server for working with several coding agents from Telegram
