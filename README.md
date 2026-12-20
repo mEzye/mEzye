@@ -20,7 +20,7 @@ Now I build things with AI agents: I keep the architecture and decisions, agents
 
 <a href="https://github.com/mEzye/downfall"><img src="https://raw.githubusercontent.com/mEzye/downfall/main/assets/demo.gif" alt="downfall main menu" width="640"></a>
 
-[**agents-orchestrate**](https://github.com/mEzye/skills/tree/main/global/agents-orchestrate) - decides whether the main coding agent does a task itself or gives it to a subagent, and which model that subagent runs on
+[**agents-orchestrate**](https://github.com/mEzye/skills/tree/main/global/agents-orchestrate) - lets the main coding agent run subagents. It picks the model for each task and keeps every agent on one shared plan
 
 [**skills**](https://github.com/mEzye/skills) - my skills for Claude Code and Codex
 
